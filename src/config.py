@@ -1,6 +1,5 @@
-from dotenv import load_dotenv
-import os
+from pathlib import Path
 
-load_dotenv()
-
-API_KEY = os.getenv("")
+GBFS_URL = "https://gbfs.kappa.fifteen.eu/gbfs/2.2/mobi/en/gbfs.json"
+RAW_DATA_DIR =  Path("data/raw")
+TIMESTAMP_FORMAT = "%Y-%m-%dT%H%M%S"
