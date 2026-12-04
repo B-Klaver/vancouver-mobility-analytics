@@ -24,3 +24,11 @@ def save_raw_response(data, subfolder):
 
     with file_path.open("w", encoding="utf-8") as f:
         json.dump(data, f, indent=4, ensure_ascii=False)
+
+# Run this code when I execute the script, but don't run it when I import the script.
+def main():
+    data = fetch_gbfs_feed()
+    save_raw_response(data, "gbfs_catalog")
+
+if __name__ == "__main__":
+    main()
