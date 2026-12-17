@@ -28,6 +28,11 @@ def save_raw_response(data, subfolder):
         json.dump(data, f, indent=4, ensure_ascii=False)
     return file_path
 
+# Extract feed names and URLs
+#data = fetch_gbfs_feed()
+
+    
+
 # Run this code when I execute the script, but don't run it when I import the script.
 def main():
     logger.info("Fetching GBFS data feed...")
